@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Finance Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Finance Dashboard</h1>
+
+    <!-- Role Switcher -->
+    <select id="role">
+      <option value="viewer">Viewer</option>
+      <option value="admin">Admin</option>
+    </select>
+  </header>
+
+  <!-- Insights -->
+  <section id="insights">
+    <div class="card" id="topCategory"></div>
+    <div class="card" id="monthly"></div>
+  </section>
+
+  <!-- Add Transaction (Admin Only) -->
+  <section id="addSection">
+    <input type="text" id="category" placeholder="Category">
+    <input type="number" id="amount" placeholder="Amount">
+    <button onclick="addTransaction()">Add</button>
+  </section>
+
+  <!-- Transactions Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>Category</th>
+        <th>Amount</th>
+        <th>Date</th>
+        <th id="actionHeader">Action</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+
+  <p id="emptyMsg">No data available</p>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+body {
+  font-family: Arial;
+  margin: 20px;
+  background: #9bb8d6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgb(5, 5, 5);
+}
+
+#insights {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.card {
+  background: rgb(50, 99, 233);
+  padding: 15px;
+  flex: 1;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgb(247, 22, 22);
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #f01515;
+}
+
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+  size: 2px;
+  background-color: #f5eaea;
+}
+
+#addSection {
+  margin: 15px 0;
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+  #insights {
+    flex-direction: column;
+  }
+}
